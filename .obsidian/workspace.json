@@ -22,8 +22,19 @@
               "icon": "lucide-file",
               "title": "home"
             }
+          },
+          {
+            "id": "c5994be67df9540a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -43,7 +54,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -291,19 +304,9 @@
               "icon": "lucide-file",
               "title": "home"
             }
-          },
-          {
-            "id": "1f620219805694d4",
-            "type": "leaf",
-            "state": {
-              "type": "review-queue-list-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "review-queue-list-view"
-            }
           }
         ],
-        "currentTab": 14
+        "currentTab": 13
       }
     ],
     "direction": "horizontal",
@@ -327,9 +330,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "1f620219805694d4",
+  "active": "ad7844b2a6e3a728",
   "lastOpenFiles": [
     "home.md",
+    "1-А группа таблицы Менделеева, применение.md",
     "Non-NSAID Selective COX-2 and 5-LOX Inhibitors.md",
     "Parallel Artificial Membrane Permeation Assay.md",
     "Adenosine Deaminase Inhibitors.md",
@@ -354,7 +358,6 @@
     "3-b группа таблицы Менделеева, нахождение и получение.md",
     "4-A группа таблицы Менделеева, химические свойства простых веществ.md",
     "4-A группа таблицы Менделеева, получение простых веществ.md",
-    "4-A группа таблицы Менделеева, применение.md",
     "images/taxes1.png",
     "images/place.png",
     "images/intersection.png",
