@@ -27,10 +27,14 @@
             "id": "c5994be67df9540a",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "основы неорганической химии.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "основы неорганической химии"
             }
           }
         ],
@@ -84,7 +88,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -330,8 +337,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "ad7844b2a6e3a728",
+  "active": "c5994be67df9540a",
   "lastOpenFiles": [
+    "экзотермический процесс.md",
+    "экстенсивные свойства системы.md",
     "home.md",
     "1-А группа таблицы Менделеева, применение.md",
     "Non-NSAID Selective COX-2 and 5-LOX Inhibitors.md",
@@ -356,8 +365,6 @@
     "3-A группа таблицы менделеева, физические свойства простых веществ.md",
     "3-A группа таблицы менделеева, химические свойства простых веществ.md",
     "3-b группа таблицы Менделеева, нахождение и получение.md",
-    "4-A группа таблицы Менделеева, химические свойства простых веществ.md",
-    "4-A группа таблицы Менделеева, получение простых веществ.md",
     "images/taxes1.png",
     "images/place.png",
     "images/intersection.png",
