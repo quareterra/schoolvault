@@ -22,20 +22,6 @@
               "icon": "lucide-file",
               "title": "home"
             }
-          },
-          {
-            "id": "3350a0bb34215fb4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "эндотермический процесс.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "эндотермический процесс"
-            }
           }
         ]
       }
@@ -322,6 +308,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "bases:Create new base": false,
       "switcher:Open quick switcher": true,
       "graph:Open graph view": false,
@@ -337,9 +324,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "home.md",
     "эндотермический процесс.md",
     "1-b группа таблицы Менделеева.md",
-    "home.md",
     "эффективный заряд ядра.md",
     "эриохром черный Т.md",
     "энтропия фазовых переходов первого рода.md",
