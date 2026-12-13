@@ -12,11 +12,29 @@
             "type": "leaf",
             "pinned": true,
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "home.md",
+                "mode": "preview",
+                "source": true
+              },
               "pinned": true,
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "home"
+            }
+          },
+          {
+            "id": "3350a0bb34215fb4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "эндотермический процесс.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "эндотермический процесс"
             }
           }
         ]
@@ -77,8 +95,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -318,8 +335,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "b45fc7f0d0ed852c",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "эндотермический процесс.md",
+    "1-b группа таблицы Менделеева.md",
+    "home.md",
     "эффективный заряд ядра.md",
     "эриохром черный Т.md",
     "энтропия фазовых переходов первого рода.md",
@@ -332,7 +352,6 @@
     "энергия фотона.md",
     "энергия распостраняется квантами.md",
     "энергия активации.md",
-    "эндотермический процесс.md",
     "элементы симметрии первого рода.md",
     "элементы симметрии.md",
     "элементарная ячейка кристаллической решетки.md",
@@ -344,8 +363,6 @@
     "электролиз расплава.md",
     "электролиз водного раствора.md",
     "электролиз.md",
-    "электродвижущая сила реакции.md",
-    "электрод.md",
     "templates",
     "Pasted image 20261102164231.png",
     "Pasted image 20261102164133.png",
