@@ -22,8 +22,23 @@
               "icon": "lucide-file",
               "title": "home"
             }
+          },
+          {
+            "id": "c00fd673dda0f253",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "шпаргалка формул (аналитическая химия).md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "шпаргалка формул (аналитическая химия)"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -322,7 +337,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "c00fd673dda0f253",
   "lastOpenFiles": [
     "home.md",
     "эндотермический процесс.md",

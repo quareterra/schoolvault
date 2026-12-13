@@ -10,5 +10,6 @@
   "templater-obsidian",
   "multi-properties",
   "obsidian-excalidraw-plugin",
-  "typst"
+  "typst",
+  "dataview"
 ]
