@@ -7,5 +7,11 @@
   "livePreview": false,
   "tabSize": 4,
   "defaultViewMode": "preview",
-  "promptDelete": false
+  "promptDelete": false,
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 80
+  }
 }

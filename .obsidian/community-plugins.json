@@ -1,5 +1,4 @@
 [
-  "dataview",
   "obsidian-git",
   "homepage",
   "obsidian-vimrc-support",
@@ -10,5 +9,6 @@
   "obsidian-completr",
   "templater-obsidian",
   "multi-properties",
-  "obsidian-excalidraw-plugin"
+  "obsidian-excalidraw-plugin",
+  "typst"
 ]

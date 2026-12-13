@@ -22,23 +22,8 @@
               "icon": "lucide-file",
               "title": "home"
             }
-          },
-          {
-            "id": "c5994be67df9540a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "основы неорганической химии.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "основы неорганической химии"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -96,7 +81,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -174,6 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "аналитическая химия практика.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -313,7 +300,7 @@
             }
           }
         ],
-        "currentTab": 13
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -329,52 +316,50 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": true,
       "command-palette:Open command palette": false,
-      "obsidian-git:Open Git source control": false,
       "homepage:Open homepage": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "templater-obsidian:Templater": false,
-      "obsidian-spaced-repetition:Review flashcards": false,
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "c5994be67df9540a",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "экзотермический процесс.md",
-    "экстенсивные свойства системы.md",
     "home.md",
-    "1-А группа таблицы Менделеева, применение.md",
-    "Non-NSAID Selective COX-2 and 5-LOX Inhibitors.md",
-    "Parallel Artificial Membrane Permeation Assay.md",
-    "Adenosine Deaminase Inhibitors.md",
-    "1-b группа таблицы Менделеева, химические свойства простых веществ.md",
-    "Adenosine A2A receptor antagonists.md",
-    "1-А группа таблицы менделеева, физические свойства простый веществ.md",
-    "2-b группа таблицы Менделеева, физические свойства простых веществ.md",
-    "Excalidraw/LaComplex.md",
-    "AutoDock Vina.md",
-    "темы исследования.md",
-    "Untitled.md",
-    "протолитическая теория Брёнстеда-Лоури.md",
-    "диаграммы Фроста.md",
-    "7-A группа таблицы Мендеелева, свойства простых веществ.md",
+    "2-b группа таблицы Менделеева.md",
+    "аналитическая химия лекции pdf.md",
+    "аналитическая химия лекции.md",
+    "погрешность осадительного титрования.md",
+    "меркурометрия.md",
+    "роданометрия.md",
+    "аргентометрия.md",
+    "индикаторы в осадительном титровании.md",
+    "титрование смеси в осадительном титровании.md",
+    "кривые осадительного титрования.md",
+    "методы осадительного титрования.md",
+    "условия применения осадительного титрования.md",
+    "факторы, влияющие на растворимость.md",
+    "учет конкурирующих реакций в растворимости.md",
+    "учет ионной силы в растворимости.md",
+    "концентрационное произведение растворимости.md",
+    "условное произведение растворимости.md",
+    "солевой эффект.md",
+    "концентрационная растворимость.md",
     "7-A группа таблицы Мендеелева, применение.md",
-    "7-A группа таблицы Менделеева, получение простых веществ.md",
-    "7-A группа таблицы Менделеева.md",
-    "8-A группа таблицы Менделеева.md",
-    "2-А группа таблицы Менделеева, применение.md",
-    "3-A группа таблицы менделеева, физические свойства простых веществ.md",
-    "3-A группа таблицы менделеева, химические свойства простых веществ.md",
-    "3-b группа таблицы Менделеева, нахождение и получение.md",
-    "images/taxes1.png",
-    "images/place.png",
-    "images/intersection.png",
-    "images/museum2.png",
-    "images/museum.png",
-    "images/job2-1.png",
-    "images/job2-2.png",
-    "images/job3-1.png",
-    "images/job3-2.png",
-    "images/job1.png",
+    "аналитическая химия практика 6.md",
+    "аналитическая химия практика.md",
+    "AutoDock Vina.md",
+    "5-А группа таблицы Менделеева.md",
+    "общая растворимость.md",
+    "Pasted image 20261102164231.png",
+    "Pasted image 20261102164133.png",
+    "Pasted image 20261102162901.png",
+    "Pasted image 20261028205850.png",
+    "Pasted image 20261019104403.png",
+    "Pasted image 20261007133312.png",
+    "Pasted image 20261001121206.png",
+    "Pasted image 20261001121118.png",
+    "Pasted image 20261001120256.png",
+    "Pasted image 20261001120222.png",
     "hammer_time",
     "doc_2025-10-20_18-21-05.obsidian.vimrc",
     "styles.css",
