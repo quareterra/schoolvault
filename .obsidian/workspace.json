@@ -22,8 +22,23 @@
               "icon": "lucide-file",
               "title": "home"
             }
+          },
+          {
+            "id": "2f6fc856ea74a555",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "физика экзамен.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "физика экзамен"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -322,10 +337,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "2f6fc856ea74a555",
   "lastOpenFiles": [
-    "шпаргалка формул (аналитическая химия).md",
     "home.md",
+    "физика экзамен.md",
+    "шпаргалка формул (аналитическая химия).md",
     "правила vault.md",
     "эндотермический процесс.md",
     "1-b группа таблицы Менделеева.md",
@@ -349,7 +365,6 @@
     "электроотрицательность.md",
     "электролиты.md",
     "электролитическая диссоциация.md",
-    "электролиз расплава.md",
     "templates",
     "Pasted image 20261102164231.png",
     "Pasted image 20261102164133.png",
