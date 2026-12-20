@@ -13,5 +13,20 @@
   "saveNextToNote": false,
   "enabledCss": false,
   "concurrency": "5",
-  "version": "2"
+  "version": "2",
+  "prevConfig": {
+    "pageSize": "A4",
+    "marginType": "3",
+    "showTitle": false,
+    "open": true,
+    "scale": 50,
+    "landscape": false,
+    "marginTop": "5",
+    "marginBottom": "5",
+    "marginLeft": "5",
+    "marginRight": "5",
+    "displayHeader": false,
+    "displayFooter": false,
+    "cssSnippet": "0"
+  }
 }
