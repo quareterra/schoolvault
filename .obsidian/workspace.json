@@ -24,21 +24,35 @@
             }
           },
           {
-            "id": "2f6fc856ea74a555",
+            "id": "5a8efae6b75d0422",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "физика экзамен.md",
-                "mode": "source",
+                "file": "аналитическая химия лекции.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "физика экзамен"
+              "title": "аналитическая химия лекции"
+            }
+          },
+          {
+            "id": "1aa47822f8f6e304",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "аналитическая химия лекции pdf.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "аналитическая химия лекции pdf"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -337,9 +351,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "2f6fc856ea74a555",
+  "active": "1aa47822f8f6e304",
   "lastOpenFiles": [
     "home.md",
+    "аналитическая химия лекции.md",
     "физика экзамен.md",
     "шпаргалка формул (аналитическая химия).md",
     "правила vault.md",
@@ -364,7 +379,6 @@
     "электроотрицательность элементов.md",
     "электроотрицательность.md",
     "электролиты.md",
-    "электролитическая диссоциация.md",
     "templates",
     "Pasted image 20261102164231.png",
     "Pasted image 20261102164133.png",
