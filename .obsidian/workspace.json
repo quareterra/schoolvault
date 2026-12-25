@@ -44,6 +44,23 @@
             }
           },
           {
+            "id": "ac68ad4ac5c16e11",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "колличественные характеристики разделения.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "колличественные характеристики разделения"
+            }
+          },
+          {
             "id": "6b2692229a687c2a",
             "type": "leaf",
             "state": {
@@ -360,9 +377,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "6b2692229a687c2a",
+  "active": "ac68ad4ac5c16e11",
   "lastOpenFiles": [
     "шпаргалка формул (аналитическая химия).md",
+    "расчеты в гравиметрии.md",
     "home.md",
     "аналитическая химия лекции pdf.md",
     "аналитическая химия лекции.md",
@@ -387,7 +405,6 @@
     "элементарная ячейка кристаллической решетки.md",
     "электрохимическая ячейка.md",
     "электроотрицательность элементов.md",
-    "электроотрицательность.md",
     "templates",
     "Pasted image 20261102164231.png",
     "Pasted image 20261102164133.png",
